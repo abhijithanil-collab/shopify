@@ -1,0 +1,7 @@
+[
+{"order_id":"ORD0001","order_number":"Order #0001","customer_name":"Emma Johnson","first_name":"Emma","payment_method":"Card - Visa","payment_details":"36832482364823","address":"101 Main St, Austin, TX","email":"emma.johnson@email.com","order_status":"Delivered"},
+{"order_id":"ORD0002","order_number":"Order #0002","customer_name":"Lucas Smith","first_name":"Lucas","payment_method":"COD","payment_details":null,"address":"23 Elm Dr, Boston, MA","email":"lucas.smith@email.com","order_status":"In Shipping"},
+{"order_id":"ORD0003","order_number":"Order #0003","customer_name":"Sophia Williams","first_name":"Sophia","payment_method":"Card - Mastercard","payment_details":"52917364028815","address":"445 Oak Ln, Denver, CO","email":"sophia.w@email.com","order_status":"Return Initiated"},
+{"order_id":"ORD0004","order_number":"Order #0004","customer_name":"Ethan Brown","first_name":"Ethan","payment_method":"Card - Visa","payment_details":"47026185931742","address":"77 Pine Rd, Seattle, WA","email":"ethan.b@email.com","order_status":"Refund in Progress"},
+{"order_id":"ORD0005","order_number":"Order #0005","customer_name":"Amelia Davis","first_name":"Amelia","payment_method":"COD","payment_details":null,"address":"210 Willow Ave, Miami, FL","email":"amelia.d@email.com","order_status":"Delivered"}
+]
