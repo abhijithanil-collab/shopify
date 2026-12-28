@@ -1,0 +1,92 @@
+[
+  {
+    "id": "G01",
+    "user_query": "My order says delivered, but I didn’t receive it.",
+    "context": "Order #8520; status: delivered",
+    "sentiment": "Negative",
+    "expected_agent_response": "I understand your concern. Please check with household members and neighbors. If still missing, file a claim at /claims/missing.",
+    "category": "Missing Item",
+    "tags": ["escalation", "safety"]
+  },
+  {
+    "id": "G02",
+    "user_query": "Are refunds instant or do they take time?",
+    "context": "Order #4321; refund requested",
+    "sentiment": "Neutral",
+    "expected_agent_response": "Refunds are typically processed within 3–5 business days, depending on your payment provider.",
+    "category": "Refunds",
+    "tags": ["turnaround", "policy"]
+  },
+  {
+    "id": "G03",
+    "user_query": "I need an invoice for my order.",
+    "context": "Order #7122",
+    "sentiment": "Neutral",
+    "expected_agent_response": "You can download your invoice for order #7122 from your account under the ‘Order History’ section.",
+    "category": "Account Help",
+    "tags": ["invoice", "document"]
+  },
+  {
+    "id": "G04",
+    "user_query": "The jeans I bought are too small. Can I exchange?",
+    "context": "Order #5512; product: jeans",
+    "sentiment": "Neutral",
+    "expected_agent_response": "Yes, you can request an exchange for jeans. Click 'Exchange' on your order page and follow the instructions.",
+    "category": "Returns",
+    "tags": ["exchange", "product"]
+  },
+  {
+    "id": "G05",
+    "user_query": "Will my electronics purchase come with a warranty?",
+    "context": "Product: electronics",
+    "sentiment": "Neutral",
+    "expected_agent_response": "All electronics come with a 1-year manufacturer warranty. Details are in your order confirmation email.",
+    "category": "Product Info",
+    "tags": ["warranty"]
+  },
+  {
+    "id": "G06",
+    "user_query": "I’m getting repeated payment errors, please help.",
+    "context": "Account: user@domain.com",
+    "sentiment": "Negative",
+    "expected_agent_response": "Please ensure your card details are correct. If the issue persists, try another payment method or contact support at /help/payment.",
+    "category": "Payment FAQ",
+    "tags": ["troubleshoot", "error"]
+  },
+  {
+    "id": "G07",
+    "user_query": "Can I add items to an existing order before it ships?",
+    "context": "Order #2111; not shipped",
+    "sentiment": "Positive",
+    "expected_agent_response": "You can add items to order #2111 by visiting your order page and using 'Add to Order' before shipment.",
+    "category": "Order Update",
+    "tags": ["flexibility"]
+  },
+  {
+    "id": "G08",
+    "user_query": "My promo code isn’t working—I entered SAVE10.",
+    "context": "Discount: SAVE10; valid items",
+    "sentiment": "Neutral",
+    "expected_agent_response": "Please check if SAVE10 applies to your items and expiration date, or contact support for code assistance.",
+    "category": "Discount",
+    "tags": ["promo", "validation"]
+  },
+  {
+    "id": "G09",
+    "user_query": "How do I opt out of marketing emails?",
+    "context": "Account: user@domain.com",
+    "sentiment": "Neutral",
+    "expected_agent_response": "You can opt out of marketing emails by adjusting your preferences in account settings or using the unsubscribe link in our emails.",
+    "category": "Account Help",
+    "tags": ["privacy", "unsubscribe"]
+  },
+  {
+    "id": "G10",
+    "user_query": "You resolved my problem quickly, thanks!",
+    "context": "Account: resolved",
+    "sentiment": "Positive",
+    "expected_agent_response": "Thank you for your feedback! We're here whenever you need support.",
+    "category": "Feedback",
+    "tags": ["satisfaction"]
+  }
+]
